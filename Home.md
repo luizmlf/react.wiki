@@ -1,7 +1,7 @@
 # Tutorial para utilização do Fluent 2 no React!
 
 ## Documentação de Referência:
-- [Microsoft - Fluent 2](https://fluent2.microsoft.design/)
+- [Microsoft - Fluent 2](https://fluent2.microsoft.design/get-started/develop)
 - [Fluent UI React v9](https://react.fluentui.dev/?path=/docs/concepts-developer-quick-start--page)
 
 ## Instalação:
