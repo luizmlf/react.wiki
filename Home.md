@@ -54,7 +54,9 @@
 ## Componentes
 - São criados na pasta **src/components**.
 - Muito utilizados com Arrow Functions.
-
+- Arquivo .jsx, código fica no return do componente.
+- Cada componente possui apenas um elemento pai (tudo fica encapsulado dentro de uma tag só)
+- { /\* Comentário aqui */ } = Comentário em arquivos .jsx
 
 Exemplo de componente:
 ```react
@@ -77,5 +79,11 @@ Sintaxe de importação:
 
 ```
 ìmport Componente from './components/Componente'
+```
+
+Após a importação do componente, ele pode ser utilizado como tags html, por exemplo:
+
+```
+<Componente/>
 ```
 
